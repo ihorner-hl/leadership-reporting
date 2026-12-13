@@ -736,7 +736,7 @@ if (D.psEconomics) {
       options: { chartColors: [C_NET], lineSize: 2.25, lineDataSymbol: "circle", lineDataSymbolSize: 6 } },
   ], {
     x: CX + 0.12, y: CY + 0.38, w: CW - 0.24, h: CH - 0.46,
-    valAxisMinVal: -60000, valAxisMaxVal: 80000, valAxisMajorUnit: 20000, valAxisLabelFormatCode: '$#,##0,"k"',
+    valAxisMinVal: E.valMin ?? -60000, valAxisMaxVal: E.valMax ?? 80000, valAxisMajorUnit: 20000, valAxisLabelFormatCode: '$#,##0,"k"',
     valAxisLabelColor: FAINT, valAxisLabelFontSize: 6.5, valAxisLabelFontFace: FONT, valGridLine: { color: TRACK, size: 0.5 },
     catAxisLabelColor: NAVY, catAxisLabelFontSize: 7.5, catAxisLabelFontFace: FONT, catAxisLabelPos: "low", catGridLine: { style: "none" },
     showLegend: true, legendPos: "t", legendColor: "3A4B57", legendFontSize: 7.5, legendFontFace: FONT, showTitle: false,
